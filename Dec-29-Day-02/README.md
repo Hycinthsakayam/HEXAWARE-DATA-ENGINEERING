@@ -1,22 +1,27 @@
 # Dec 29 - Day 2
 
-**Topic:** SQL Server Practice
+## Topic: SQL Queries, Joins and Library Database
 
-## Files
+For Day 2, I continued practising SQL Server queries. The exercises included working with student marks and creating queries for a Library Database.
 
-- `StudentMarks_Exercises(2).pdf` - Student marks questions from the trainer.
-- `StudentMarks_Exercises_Day2.sql` - Queries for the student marks exercises.
-- `LibraryDB_SQL_Server_Exercise(1).pdf` - Library database questions from the trainer.
-- `LibraryDB_Exercise.sql` - My SQL answers for the library exercise.
+## Topics covered
 
-## What I practised
+- SELECT queries and filtering records
+- Subqueries and aggregate functions
+- ROW_NUMBER, RANK and DENSE_RANK
+- Table scan and index seek
+- Creating related tables using primary and foreign keys
+- Constraints such as NOT NULL, UNIQUE, CHECK and DEFAULT
+- INNER JOIN, LEFT JOIN, RIGHT JOIN and FULL OUTER JOIN
+- SELF JOIN and CROSS JOIN
+- GROUP BY, HAVING and common aggregate functions
+- INSERT, UPDATE and DELETE statements
+- Writing queries for reports and challenge questions
 
-Today I practised writing SQL queries using joins and subqueries. I also worked with ROW_NUMBER, RANK and DENSE_RANK, and compared a table scan with an index seek.
+## A concept I learned
 
-In the library exercise, I created tables with primary keys, foreign keys and other constraints. I practised SELECT queries, different types of joins, aggregate functions, GROUP BY, HAVING, subqueries, and INSERT, UPDATE and DELETE operations.
+**JOIN:** A JOIN is used to get related information from more than one table. For example, in the Library Database, the Books table can be joined with the Authors table using AuthorId to display each book along with its author's name.
 
-## How to run
+## Running the queries
 
-I used SQL Server Management Studio (SSMS). Open each SQL file and run the queries section by section.
-
-For the Student Marks exercise, run the trainer's `StudentMarks_Setup.sql` first and then run my answer file. For the Library exercise, the SQL file creates the database, tables and sample records before running the questions.
+I used SQL Server Management Studio (SSMS). For the Student Marks exercise, run the setup SQL file first and then run the answer queries. For the Library Database exercise, open LibraryDB_Exercise.sql and execute it section by section. It creates the database, tables and sample records before running the practice queries.
