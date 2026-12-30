@@ -1,20 +1,15 @@
 # Dec 28 - Day 1
 
-**Topic:** SQL Basics - Employee Table Exercises
+**Topic:** SQL Basics
 
-## Files in this folder
+## Files
 
-- `SQL Exercises (1).pdf` - Questions given by the trainer.
-- `SQL_Exercises_Day1.sql` - My SQL answers for the assignment.
+- `SQL_Exercises_Day1.sql` - My answers for the SQL exercises.
 
-## What I practised
+## What I learned
 
-In this assignment, I worked with an Employee table in SQL Server. I practised creating a database and table, inserting employee details, and writing SELECT queries to retrieve the required records.
-
-I also practised updating and deleting records. In the last section, I used aggregate functions like COUNT, MAX, MIN, AVG and SUM, along with GROUP BY, HAVING and a subquery.
+I practised creating a database and table, inserting employee details, and using SELECT queries. I also worked with UPDATE, DELETE, and aggregate functions such as COUNT, MAX, MIN, AVG and SUM.
 
 ## How to run
 
-I used SQL Server Management Studio (SSMS) for this assignment. Open the SQL file, connect to the SQL Server instance, and run the queries section by section.
-
-The SELECT queries display the results in the Results tab. UPDATE and DELETE queries change the table data, so it is better to run the complete assignment on a fresh copy of the sample data.
+Open the SQL file in SSMS, connect to SQL Server, and run the queries section by section.
