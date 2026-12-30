@@ -1,15 +1,25 @@
 # Dec 28 - Day 1
 
-**Topic:** SQL Basics
+## Topic: SQL Basics
 
-## Files
+This was my first SQL practice assignment for the Hexaware Data Engineering training. I used an Employee table to practise the basic operations in SQL Server.
 
-- `SQL_Exercises_Day1.sql` - My answers for the SQL exercises.
+## Topics covered
 
-## What I learned
+- Creating a database and a table
+- Inserting employee records
+- Retrieving data using SELECT
+- Filtering records with WHERE, BETWEEN, IN and LIKE
+- Sorting and displaying distinct values
+- Updating and deleting records
+- Using COUNT, SUM, AVG, MIN and MAX
+- Grouping records with GROUP BY and filtering groups with HAVING
+- Finding the second-highest salary using a subquery
 
-I practised creating a database and table, inserting employee details, and using SELECT queries. I also worked with UPDATE, DELETE, and aggregate functions such as COUNT, MAX, MIN, AVG and SUM.
+## A concept I learned
 
-## How to run
+**WHERE and HAVING:** WHERE filters individual rows before grouping. HAVING is used to filter the groups created by GROUP BY.
 
-Open the SQL file in SSMS, connect to SQL Server, and run the queries section by section.
+## Running the queries
+
+I used SQL Server Management Studio (SSMS). Open the SQL file, connect to the database, and execute the sections one by one. The UPDATE and DELETE queries change the sample data, so I should reset or recreate the sample data before running them again if I want the original results.
