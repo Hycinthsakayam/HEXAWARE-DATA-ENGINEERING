@@ -1,6 +1,6 @@
--- Hexaware Data Engineering Training
+-- Day 1: Employee Management System
 -- Date: 28 December 2026
--- Day 1: Employee Management System (MS SQL Server)
+
 
 -- 1. CREATE DATABASE AND TABLE
 
@@ -226,4 +226,4 @@ SELECT MAX(Salary) AS SecondHighestSalary
 FROM Employees
 WHERE Salary < (SELECT MAX(Salary) FROM Employees);
 
--- End of Day 1 assignment.
+
