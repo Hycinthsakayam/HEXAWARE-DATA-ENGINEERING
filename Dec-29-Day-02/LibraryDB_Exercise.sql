@@ -606,6 +606,8 @@ WHERE NOT EXISTS (SELECT 1 FROM dbo.Books B WHERE B.AuthorId = A.AuthorId);
 DELETE FROM dbo.Borrowings WHERE ReturnDate < '2026-02-01';
 
 -- 6. Attempt to delete an author who still has books. Observe the foreign key error.
--- This statement is expected to fail because the author is referenced by rows in Books.
+
 DELETE FROM dbo.Authors WHERE AuthorName = 'James Clear';
 GO
+
+-- This statement is expected to fail because the author is referenced by rows in Books.
