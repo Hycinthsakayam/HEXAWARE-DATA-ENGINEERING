@@ -7,10 +7,8 @@ For Day 4, I worked on a cinema dataset using Python and Pandas. The exercises c
 ## Files in this folder
 
 1. [README.md](README.md) - Topics covered and instructions for running the assignment.
-2. [Pandas_Cinema_Exercises.pdf](Pandas_Cinema_Exercises.pdf) - Original assignment questions.
-3. [Cinema_Starter.py](Cinema_Starter.py) - Starter code provided for the exercise.
-4. [Pandas_Cinema_Day4.py](Pandas_Cinema_Day4.py) - Completed answers for the Pandas exercises.
-5. [Screenings.csv](Screenings.csv) - Screening data used by the Python program.
+2. [Cinema_Starter.py](Cinema_Starter.py) - Starter code provided for the exercise.
+3. [Pandas_Cinema_Day4.py](Pandas_Cinema_Day4.py) - Completed answers for the Pandas exercises.
 
 ## Topics covered
 
@@ -37,7 +35,7 @@ For Day 4, I worked on a cinema dataset using Python and Pandas. The exercises c
 
 ## Running the program
 
-Keep Screenings.csv in the same folder as the Python files. Open the folder in VS Code and run:
+Keep the original Screenings.csv file from the assignment in the same folder as the Python files. Open the folder in VS Code and run:
 
 ```bash
 python Pandas_Cinema_Day4.py
