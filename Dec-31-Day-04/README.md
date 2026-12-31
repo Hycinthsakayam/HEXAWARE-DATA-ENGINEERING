@@ -2,13 +2,7 @@
 
 ## Topic: Pandas and Cinema Data Analysis
 
-For Day 4, I worked on a cinema dataset using Python and Pandas. The exercises covered creating sample film data, reading a CSV file, cleaning the screening records and analysing ticket sales and revenue.
-
-## Files in this folder
-
-1. [README.md](README.md) - Topics covered and instructions for running the assignment.
-2. [Cinema_Starter.py](Cinema_Starter.py) - Starter code provided for the exercise.
-3. [Pandas_Cinema_Day4.py](Pandas_Cinema_Day4.py) - Completed answers for the Pandas exercises.
+cinema dataset using Python and Pandas. The exercises covered creating sample film data, reading a CSV file, cleaning the screening records and analysing ticket sales and revenue.
 
 ## Topics covered
 
